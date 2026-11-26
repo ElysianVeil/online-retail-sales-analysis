@@ -1,99 +1,97 @@
-Online Retail Business Performance Dashboard
+# Online Retail Business Performance Dashboard
 
-Project Overview
+## 1. Project Overview
 
-This project presents an interactive Online Retail Business Performance Dashboard developed using Microsoft Power BI. It analyses historical online retail transactions to provide insights into revenue performance, product demand, order distribution across countries, and sales trends over time.
+The **Online Retail Business Performance Dashboard** is an interactive business intelligence project developed using Microsoft Power BI. It analyses historical online retail transaction data to provide insights into revenue performance, product demand, order distribution across countries, and monthly sales trends.
 
-The dashboard transforms raw transactional data into visual insights that can support business monitoring and data-driven decision-making.
+The dashboard transforms raw transactional data into meaningful visualisations, enabling users to explore business performance and identify patterns that can support informed, data-driven decision-making.
 
-Dataset
+## 2. Dataset
 
-The project uses the UCI Online Retail Dataset.
+This project uses the [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail), obtained from the UCI Machine Learning Repository.
 
-The dataset contains transactional records from a UK-based online retailer between December 2010 and December 2011.
+The dataset contains transactional records from a UK-based online retailer covering the period between **December 2010 and December 2011**.
 
-Key dataset fields:
+### Dataset Fields
 
-InvoiceNo – Transaction or invoice number.
+| Field | Description |
+|---|---|
+| `InvoiceNo` | Unique invoice or transaction number. |
+| `StockCode` | Unique identifier assigned to each product. |
+| `Description` | Description or name of the product. |
+| `Quantity` | Number of units purchased in a transaction. |
+| `InvoiceDate` | Date and time when the transaction occurred. |
+| `UnitPrice` | Price per unit of the product. |
+| `CustomerID` | Unique customer identification number. |
+| `Country` | Country associated with the customer. |
 
-StockCode – Unique product code.
+## 3. Dashboard Features
 
-Description – Product description.
+The dashboard consists of **two interactive slicers and four data visualisations**, allowing users to explore different aspects of online retail performance.
 
-Quantity – Number of units purchased.
+### 3.1 Interactive Slicers
 
-InvoiceDate – Date and time of the transaction.
+| Slicer | Function |
+|---|---|
+| **Year** | Filters dashboard data according to the selected year. |
+| **Country** | Filters dashboard data according to the selected country. |
 
-UnitPrice – Price per unit.
+### 3.2 Data Visualisations
 
-CustomerID – Customer identification number.
+| Visualisation | Description |
+|---|---|
+| **Line Chart – Monthly Revenue Trends** | Displays monthly revenue performance, highlighting changes and patterns in revenue over time. |
+| **Bar Chart – Top 10 Products** | Identifies the ten leading products based on their total quantity sold. |
+| **Donut Chart – Orders by Top 5 Countries** | Illustrates the distribution of orders among the five countries with the highest order counts. |
+| **Area Chart – Monthly Quantity Sold** | Shows changes in the total quantity of products sold across different months. |
 
-Country – Customer's country.
+## 4. Tools and Technologies
 
-Dashboard Features
+The following tools and technologies were used in developing the project:
 
-The dashboard contains two interactive slicers and four visualisations.
+- **Microsoft Power BI Desktop:** Dashboard development, data modelling, and visualisation.
+- **Power Query:** Data cleaning, preparation, and transformation.
+- **DAX (Data Analysis Expressions):** Creation of calculated measures for business performance analysis.
+- **UCI Machine Learning Repository:** Source of the retail transaction dataset.
 
-Interactive Slicers
+## 5. Business Questions Addressed
 
-Year: Filters the dashboard according to the selected year.
+The dashboard was developed to explore the following business questions:
 
-Country: Filters the dashboard based on the selected country.
+1. How does revenue change from month to month?
+2. Which ten products generate the highest sales quantities?
+3. Which five countries account for the largest number of orders?
+4. How does product demand change over time?
+5. How do revenue and product demand vary across different years and countries?
 
-Visualisations
+## 6. Project Objectives
 
-Visualisation
+The main objectives of this project are to:
 
-Description
+- Analyse historical online retail transaction data.
+- Examine monthly revenue and sales quantity trends.
+- Identify products with the highest demand.
+- Evaluate the geographical distribution of customer orders.
+- Develop an interactive dashboard that facilitates the exploration of retail business performance.
 
-Line Chart – Revenue Trends per Month
+## 7. Dashboard Preview
 
-Displays monthly revenue performance and highlights changes in revenue over time.
+The following section provides a visual representation of the completed Power BI dashboard.
 
-Bar Chart – Top 10 Products
+![Online Retail Business Performance Dashboard](screenshots/dashboard-preview.png)
 
-Identifies the ten leading products based on quantity sold.
+## 8. Project Limitations
 
-Donut Chart – Orders by Top 5 Countries
+The dataset provides transactional information but does not include product acquisition costs, inventory records, or marketing expenditure.
 
-Illustrates how orders are distributed among the five leading countries.
+Consequently, the dashboard focuses on revenue, order distribution, product demand, and sales trends. It does not measure actual business profit, inventory turnover, or marketing return on investment.
 
-Area Chart – Quantity Sold over the Months
+## 9. Conclusion
 
-Shows monthly changes in the quantity of products sold.
+This project demonstrates the application of business intelligence and data visualisation techniques in analysing online retail performance.
 
-Tools and Technologies
+By combining interactive filters with multiple visualisations, the dashboard provides an accessible way to examine revenue trends, product demand, and geographical order distribution. It illustrates how historical transactional data can be transformed into useful business insights to support decision-making.
 
-Microsoft Power BI Desktop – Dashboard development and data visualisation.
+---
 
-Power Query – Data preparation and transformation.
-
-DAX (Data Analysis Expressions) – Creation of analytical measures.
-
-UCI Machine Learning Repository – Dataset source.
-
-Business Questions Addressed
-
-The dashboard helps explore the following questions:
-
-How does revenue change from month to month?
-
-Which ten products have the highest sales quantities?
-
-Which five countries account for the largest share of orders?
-
-How does product demand change over time?
-
-How do revenue and product demand vary across different years and countries?
-
-Project Objectives
-
-Analyse historical online retail transaction data.
-
-Identify monthly revenue and sales quantity trends.
-
-Determine the products with the highest demand.
-
-Examine the geographical distribution of orders.
-
-Provide an interactive dashboard for exploring business performance.
+**Developed with Microsoft Power BI**
