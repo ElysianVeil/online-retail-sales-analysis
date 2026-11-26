@@ -78,7 +78,7 @@ The main objectives of this project are to:
 
 The following section provides a visual representation of the completed Power BI dashboard.
 
-![Online Retail Business Performance Dashboard](screenshots/dashboard-preview.png)
+![Online Retail Business Performance Dashboard](Screenshots/dashboard-preview.png)
 
 ## 8. Project Limitations
 
